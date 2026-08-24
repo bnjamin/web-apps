@@ -656,8 +656,7 @@ define([
                                            (this.editorConfig.mode !== 'view') && !this._state.isFormDisconnected;
             this.api.asc_setViewMode(!this.appOptions.canFillForms);
 
-            this.appOptions.canBranding  = params.asc_getCustomization();
-            this.appOptions.canBranding && this.setBranding(this.appOptions.customization);
+            this.setBranding(this.appOptions.customization);
 
             this.appOptions.canDownload       = this.permissions.download !== false;
             this.appOptions.canPrint          = (this.permissions.print !== false);
@@ -1740,15 +1739,13 @@ define([
                 this.view.menuItemsDarkMode.setChecked(Common.UI.Themes.isContentThemeDark());
             }
 
-            if (this.appOptions.canBranding) {
-                var value = this.appOptions.customization;
-                if ( value && value.logo && (value.logo.image || value.logo.imageDark || value.logo.imageLight)) {
-                    var image = Common.UI.Themes.isDarkTheme() ? (value.logo.imageDark || value.logo.image || value.logo.imageLight) :
-                                                                 (value.logo.imageLight || value.logo.image || value.logo.imageDark);
-                    if (_logoImage !== image) {
-                        _logoImage = image;
-                        $('#header-logo img').attr('src', image);
-                    }
+            var value = this.appOptions.customization;
+            if ( value && value.logo && (value.logo.image || value.logo.imageDark || value.logo.imageLight)) {
+                var image = Common.UI.Themes.isDarkTheme() ? (value.logo.imageDark || value.logo.image || value.logo.imageLight) :
+                                                             (value.logo.imageLight || value.logo.image || value.logo.imageDark);
+                if (_logoImage !== image) {
+                    _logoImage = image;
+                    $('#header-logo img').attr('src', image);
                 }
             }
         },

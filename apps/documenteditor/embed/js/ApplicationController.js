@@ -683,9 +683,8 @@ DE.ApplicationController = new(function(){
 
     function onEditorPermissions(params) {
         appOptions.canFillForms   = false; // use forms editor for filling forms
-        appOptions.canSubmitForms = appOptions.canLicense && (typeof (config.customization) == 'object') && !!config.customization.submitForm;
-        appOptions.canBranding  = params.asc_getCustomization();
-        appOptions.canBranding && setBranding(config.customization);
+        appOptions.canSubmitForms = (typeof (config.customization) == 'object') && !!config.customization.submitForm;
+        setBranding(config.customization);
 
         var type = /^(?:(docxf|oform))$/.exec(docConfig.fileType);
         appOptions.isOForm = !!(type && typeof type[1] === 'string'); // oform and docxf

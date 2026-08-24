@@ -20,7 +20,6 @@ export class storeAppOptions {
             changeReaderMode: action,
 
             canBrandingExt: observable,
-            canBranding: observable,
 
             isDocReady: observable,
             changeDocReady: action,
@@ -105,7 +104,6 @@ export class storeAppOptions {
     }
 
     canBrandingExt = true;
-    canBranding = true;
 
     isDocReady = false;
     changeDocReady (value) {
@@ -233,7 +231,6 @@ export class storeAppOptions {
         this.canDownload = permissions.download !== false;
         this.canReader = (!type || typeof type[1] !== 'string');
 
-        this.canBranding = params.asc_getCustomization();
         this.canBrandingExt = (typeof this.customization == 'object' || this.config.plugins);
 
         this.canFavorite = document.info && (document.info?.favorite !== undefined && document.info?.favorite !== null) && !this.isOffline;
@@ -250,7 +247,7 @@ export class storeAppOptions {
         this.canUseCommentPermissions && AscCommon.UserInfoParser.setCommentPermissions(permissions.commentGroups);
         this.canUseUserInfoPermissions && AscCommon.UserInfoParser.setUserInfoPermissions(permissions.userInfoGroups);
 
-        this.canLiveView = !!params.asc_getLiveViewerSupport() && (this.config.mode === 'view') && !(type && typeof type[1] === 'string') && isSupportEditFeature;
+        this.canLiveView = (this.config.mode === 'view') && !(type && typeof type[1] === 'string') && isSupportEditFeature;
         this.isAnonymousSupport = !!Common.EditorApi.get().asc_isAnonymousSupport();
         this.canCopy = permissions.copy !== false;
     }

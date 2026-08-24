@@ -12,7 +12,6 @@ export class storeAppOptions {
             lostEditingRights: observable,
             changeEditingRights: action,
             canBrandingExt: observable,
-            canBranding: observable,
 
             isDocReady: observable,
             changeDocReady: action,
@@ -24,7 +23,6 @@ export class storeAppOptions {
     isEdit = false;
     canViewComments = false;
     canBrandingExt = true;
-    canBranding = true;
     config = {};
     customization;
 
@@ -135,7 +133,6 @@ export class storeAppOptions {
         this.canDownloadOrigin = false;
         this.canDownload = permissions.download !== false;
 
-        this.canBranding = params.asc_getCustomization();
         this.canBrandingExt = (typeof this.customization == 'object' || this.config.plugins);
 
         this.canUseReviewPermissions = (!!permissions.reviewGroups || this.customization 
@@ -146,7 +143,7 @@ export class storeAppOptions {
         this.canUseCommentPermissions && AscCommon.UserInfoParser.setCommentPermissions(permissions.commentGroups);
         this.canUseUserInfoPermissions && AscCommon.UserInfoParser.setUserInfoPermissions(permissions.userInfoGroups);
 
-        this.canLiveView = !!params.asc_getLiveViewerSupport() && (this.config.mode === 'view') && isSupportEditFeature;
+        this.canLiveView = (this.config.mode === 'view') && isSupportEditFeature;
         this.isAnonymousSupport = !!Common.EditorApi.get().asc_isAnonymousSupport();
         this.canCopy = permissions.copy !== false;
     }
