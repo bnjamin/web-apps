@@ -67,19 +67,12 @@
         "Grayscale": "Gråtoner"
       },
       "textAnonymous": "Anonymt",
-      "textBuyNow": "Besøg hjemmeside",
       "textClose": "Luk",
-      "textContactUs": "Kontakt salg",
       "textGuest": "Gæst",
       "textNo": "Nej",
-      "textNoLicenseTitle": "Licensbegrænsning nået.",
-      "textPaidFeature": "Betalt funktion",
       "textRequestMacros": "En makro foretager en anmodning til URL. Vil du tillade anmodningen til %1?",
       "textYes": "Ja",
-      "titleLicenseExp": "Licens er udløbet",
-      "titleServerVersion": "Redigeringsværktøj opdateret",
-      "warnLicenseLimitedNoAccess": "Licensen er udløbet. Du har ingen adgang til dokumentredigeringsfunktionalitet. Kontakt venligst din administrator.",
-      "warnLicenseLimitedRenewed": "\nLicensen skal fornyes. Du har begrænset adgang til dokumentredigeringsfunktioner.<br>Kontakt din administrator for at få fuld adgang"
+      "titleServerVersion": "Redigeringsværktøj opdateret"
     }
   },
   "Error": {

@@ -56,10 +56,8 @@
         "Slide title": "Dias titel",
         "Table": "Tabel"
       },
-      "textBuyNow": "Besøg hjemmeside",
       "textHasMacros": "Filen indeholder makroer.<br>Ønsker du at køre makroer?",
       "textNo": "Nej",
-      "textPaidFeature": "Betalt funktion",
       "textReplaceSkipped": "Erstatningen er blevet oprettet. {0} gentagelser blev sprunget over.",
       "textReplaceSuccess": "Søgningen er blevet gennemført. Forekomster erstattet: {0}",
       "textRequestMacros": "En makro foretager en anmodning til URL. Vil du tillade anmodningen til %1?",

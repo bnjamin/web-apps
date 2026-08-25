@@ -456,18 +456,13 @@
     "textGuest": "Vierailija",
     "textHasMacros": "Tiedosto sisältää automaattisia makroja.<br>Haluatko suorittaa makrot?",
     "textNo": "Ei",
-    "textPaidFeature": "Maksullinen toiminto",
     "textReplaceSkipped": "Korvaus on suoritettu. {0} tapausta ohitettiin.",
     "textReplaceSuccess": "Haku on suoritettu. Korvaustapahtumia: {0}",
     "textRequestMacros": "Makro yrittää lähettää pyynnön URL-osoitteeseen. Haluatko sallia pyynnön lähettämisen kohteeseen %1?",
     "textYes": "Kyllä",
-    "titleLicenseExp": "Lisenssi erääntynyt",
-    "titleLicenseNotActive": "Lisenssi ei ole aktiivinen",
     "titleServerVersion": "Editori päivitetty",
     "warnDownloadAsPdf": "{0} muutetaan muokattavaan formaattiin. Siinä voi kulua jonkin aikaa. Tiedosto optimoidaan tekstin muokkausta varten, joten se ei välttämättä näytä täysin samalta kuin alkuperäinen {0}, varsinkaan jos alkuperäinen tiedosto sisältää paljon grafiikkaa.",
-    "warnLicenseAnonymous": "Pääsy tuntemattomilta käyttäjiltä estetty.<br>Tämä asiakirja avataan vain-luku -tilassa.",
-    "warnLicenseBefore": "Lisenssi ei ole aktiivinen.<br>Ota yhteyttä ylläpitäjään.",
-    "warnNoLicenseUsers": "Olet saavuttanut käyttäjärajan %1 muokkaustyökalussa. Ota yhteyttä %1 myyntiosastoon käyttöoikeuden laajentamiseksi."
+    "warnLicenseAnonymous": "Pääsy tuntemattomilta käyttäjiltä estetty.<br>Tämä asiakirja avataan vain-luku -tilassa."
   },
   "Settings": {
     "advDRMOptions": "Suojattu tiedosto",

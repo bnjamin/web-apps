@@ -92,16 +92,13 @@
       "textClose": "Sulje",
       "textGuest": "Vierailija",
       "textNo": "Ei",
-      "textPaidFeature": "Maksullinen toiminto",
       "textReplaceSkipped": "Korvaus on suoritettu. {0} tapausta ohitettiin.",
       "textReplaceSuccess": "Haku on suoritettu. Korvaustapahtumia: {0}",
       "textRequestMacros": "Makro yrittää lähettää pyynnön URL-osoitteeseen. Haluatko sallia pyynnön lähettämisen kohteeseen %1?",
       "textYes": "Kyllä",
-      "titleLicenseExp": "Lisenssi erääntynyt",
       "titleServerVersion": "Editori päivitetty",
       "txtIncorrectPwd": "Väärä salasana",
-      "warnLicenseAnonymous": "Pääsy tuntemattomilta käyttäjiltä estetty.<br>Tämä asiakirja avataan vain-luku -tilassa.",
-      "warnNoLicenseUsers": "Olet saavuttanut käyttäjärajan %1 muokkaustyökalussa. Ota yhteyttä %1 myyntiosastoon käyttöoikeuden laajentamiseksi."
+      "warnLicenseAnonymous": "Pääsy tuntemattomilta käyttäjiltä estetty.<br>Tämä asiakirja avataan vain-luku -tilassa."
     }
   },
   "Draw": {

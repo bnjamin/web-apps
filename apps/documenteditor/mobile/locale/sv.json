@@ -218,8 +218,7 @@
     "textReplaceSuccess": "Sökningen har gjorts. Förekomster som ersatts: {0}",
     "textRequestMacros": "Ett makro gör en begäran till URL. Vill du tillåta begäran till %1?",
     "textYes": "Ja",
-    "warnLicenseAnonymous": "Åtkomst nekas för anonyma användare.<br>Dokumentet öppnas enbart med läsbehörighet.                                                  ",
-    "warnNoLicenseUsers": "Gränsen är nådd för antalet %1 redigerare.<br>Kontakta %1 försäljningsteamet för personliga uppgraderings villkor."
+    "warnLicenseAnonymous": "Åtkomst nekas för anonyma användare.<br>Dokumentet öppnas enbart med läsbehörighet.                                                  "
   },
   "Settings": {
     "advDRMOptions": "Skyddad fil",
