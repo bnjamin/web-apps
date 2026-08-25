@@ -96,22 +96,18 @@
         "Yellow Orange": "Żółto-pomarańczowy",
         "Your text here": "Twój tekst tutaj"
       },
-      "textBuyNow": "Odwiedź stronę web",
       "textGuest": "Gość",
       "textNo": "Nie",
       "textNoMatches": "Brak dopasowań",
       "textOpenFile": "Wprowadź hasło, aby otworzyć plik",
-      "textPaidFeature": "Płatna funkcja",
       "textReplaceSkipped": "Zastąpiono. {0} zdarzenia zostały pominięte.",
       "textReplaceSuccess": "Wyszukiwanie zakończone. Zastąpiono {0}",
       "textRequestMacros": "Makro wysyła żądanie do adresu URL. Czy chcesz zezwolić na żądanie do %1?",
       "textYes": "Tak",
-      "titleLicenseNotActive": "Licencja jest nieaktywna",
       "titleServerVersion": "Zaktualizowano edytor",
       "titleUpdateVersion": "Wersja uległa zmianie",
       "txtIncorrectPwd": "Hasło jest nieprawidłowe",
-      "txtProtected": "Gdy wpiszesz hasło i otworzysz plik, obecne hasło dla pliku zostanie zresetowane ",
-      "warnLicenseBefore": "Licencja jest nieaktywna.<br>Prosimy o kontakt z administratorem."
+      "txtProtected": "Gdy wpiszesz hasło i otworzysz plik, obecne hasło dla pliku zostanie zresetowane "
     }
   },
   "Draw": {

@@ -39,7 +39,6 @@
   "DE.ApplicationController.textRequired": "Udfyld alle obligatoriske felter for at sende formularen.",
   "DE.ApplicationController.textSubmit": "Send",
   "DE.ApplicationController.textSubmited": "<b>Formularen blev indsendt</b><br>Klik for at lukke tippet",
-  "DE.ApplicationController.titleLicenseExp": "Licens er udløbet",
   "DE.ApplicationController.txtClose": "Luk",
   "DE.ApplicationController.txtEmpty": "(Tom)",
   "DE.ApplicationController.txtPressLink": "Tryk %1 og klik på linket",
