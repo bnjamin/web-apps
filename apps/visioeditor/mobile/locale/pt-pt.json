@@ -29,14 +29,11 @@
       "leavePageText": "Este documento tem alterações não guardadas. Clique 'Ficar na página' para que o documento seja guardado automaticamente. Clique 'Sair da página' para rejeitar todas as alterações.",
       "textAnonymous": "Anónimo",
       "textClose": "Fechar",
-      "textContactUs": "Contacte a equipa comercial",
       "textGuest": "Convidado",
       "textOpenFile": "Introduza a palavra-passe para abrir o ficheiro",
       "titleServerVersion": "Editor atualizado",
       "titleUpdateVersion": "Versão alterada",
-      "warnLicenseAnonymous": "Acesso negado a utilizadores anónimos.<br>Este documento será aberto apenas para visualização.",
-      "warnLicenseExp": "A sua licença caducou. Renove a sua licença e recarregue a página.",
-      "warnLicenseLimitedNoAccess": "A licença caducou. Não tem acesso à edição de documentos. Por favor contacte o seu administrador."
+      "warnLicenseAnonymous": "Acesso negado a utilizadores anónimos.<br>Este documento será aberto apenas para visualização."
     }
   },
   "Error": {

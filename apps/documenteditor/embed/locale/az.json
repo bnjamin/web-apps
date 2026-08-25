@@ -37,7 +37,6 @@
   "DE.ApplicationController.textRequired": "Tələb olunan bütün sahələri doldurub formanı göndərin.",
   "DE.ApplicationController.textSubmit": "Göndər",
   "DE.ApplicationController.textSubmited": "<b> Forma uğurla təqdim edildi </b> <br> İpucunu bağlamaq üçün bura klikləyin",
-  "DE.ApplicationController.titleLicenseExp": "Lisenziyanın müddəti bitdi",
   "DE.ApplicationController.txtClose": "Bağla",
   "DE.ApplicationController.txtEmpty": "(Boşdur)",
   "DE.ApplicationController.txtPressLink": "%1 düyməsinə basıb linkə klikləyin",
